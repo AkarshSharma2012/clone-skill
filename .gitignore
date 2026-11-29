@@ -1,0 +1,11 @@
+node_modules/
+.clone-staging-*
+*.env
+.env*
+!*.example
+*.zip
+.DS_Store
+.claude/
+.codex/
+.jcode/
+.cursor/

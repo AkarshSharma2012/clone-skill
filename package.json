@@ -1,0 +1,15 @@
+{
+  "name": "clone-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An all-in-one agent skill that studies any app, site or game, rebuilds it better, and refines every part until it is finished",
+  "license": "MIT",
+  "author": "Akarsh Sharma",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/",
+    "check": "node scripts/check.mjs",
+    "install-skill": "node scripts/install.mjs"
+  }
+}
