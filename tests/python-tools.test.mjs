@@ -23,7 +23,9 @@ test('parity.py scores the template feature matrix', { skip: !py && 'no python 3
   const r = run('parity.py', [join(templates, 'features.csv'), '--json']);
   assert.ok(r.status === 0 || r.status === 1, r.stderr);
   const out = JSON.parse(r.stdout);
-  assert.equal(typeof out.score, 'number');
+  assert.equal(typeof out.overall, 'number');
+  assert.equal(typeof out.feature_score, 'number');
+  assert.ok(Array.isArray(out.missing));
 });
 
 test('contrast.py checks a single colour pair', { skip: !py && 'no python 3' }, () => {
